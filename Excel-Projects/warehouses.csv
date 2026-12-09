@@ -1,0 +1,13 @@
+warehouse_id,warehouse_name,city,region,capacity_units
+1,DC-01,Delhi,North,95336
+2,DC-02,Jaipur,North,57400
+3,DC-03,Lucknow,North,57739
+4,DC-04,Mumbai,West,63484
+5,DC-05,Pune,West,75045
+6,DC-06,Ahmedabad,West,74002
+7,DC-07,Hyderabad,South,56277
+8,DC-08,Bengaluru,South,91043
+9,DC-09,Chennai,South,73410
+10,DC-10,Kolkata,East,51188
+11,DC-11,Bhubaneswar,East,90525
+12,DC-12,Indore,Central,75168
